@@ -30,7 +30,7 @@ export DEBIAN_FRONTEND=noninteractive
 export NEEDRESTART_MODE=a              # needrestart: 서비스 자동 재시작
 export NEEDRESTART_SUSPEND=1           # needrestart: 인터랙티브 모드 자체 비활성
 
-REPO_URL="https://github.com/long-while/mastodon-coc.git"
+REPO_URL="https://github.com/gilradino/mastodon-coc.git"
 INSTALL_DIR="$HOME/coc"
 TTY_DEV="/dev/tty"
 
